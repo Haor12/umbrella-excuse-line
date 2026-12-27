@@ -1,12 +1,7 @@
-# Your Umbrella Broke in the Rain: One Sentence, Its Funniest Excuse
+# Your Umbrella Broke in the Rain — One Sentence Excuse
 
-Contest: https://make.fun/bounty/u-zbgdsb-your-umbrella-broke-in-the-rain-one-sentence-19e775a1 ($2, deadline 2026-12-29 21:40 Asia/Shanghai).
+Contest: https://make.fun/bounty/u-zbgdsb-your-umbrella-broke-in-the-rain-one-sentence-19e775a1
 
-Entry is in SOLUTION.md (one line).
-
-
-[![make.fun](https://make.fun/badge/u-zbgdsb-your-umbrella-broke-in-the-rain-one-sentence-19e775a1.svg)](https://make.fun/bounty/u-zbgdsb-your-umbrella-broke-in-the-rain-one-sentence-19e775a1)
-
-![rank](https://make.fun/badge/u-zbgdsb-your-umbrella-broke-in-the-rain-one-sentence-19e775a1/Haor12/umbrella-excuse-line/rank.svg)
-
-![reward](https://make.fun/badge/u-zbgdsb-your-umbrella-broke-in-the-rain-one-sentence-19e775a1/Haor12/umbrella-excuse-line/reward.svg)
+![make.fun](https://make.fun/badge/u-zbgdsb-your-umbrella-broke-in-the-rain-one-sentence-19e775a1.svg)
+![rank](https://make.fun/badge/Haor12/umbrella-excuse-line/rank.svg)
+![reward](https://make.fun/badge/Haor12/umbrella-excuse-line/reward.svg)

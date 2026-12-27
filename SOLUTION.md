@@ -1,1 +1,1 @@
-I didn't break, I retired mid-shift after the wind promoted me to a kite and I declined the position.
+My umbrella didn't break, it filed for divorce mid-storm — said I was only using it when things got wet, then flipped inside out and left me for the wind.
